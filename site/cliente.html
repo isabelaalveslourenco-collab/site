@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área do Cliente - Oriente Móveis</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* TOPO */
+.header {
+  background: #3F3F3F;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  margin: 0;
+}
+
+.logout {
+  background: #C1121F;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CONTEÚDO */
+.container {
+  padding: 30px;
+}
+
+h3 {
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.card h4 {
+  margin: 0 0 10px 0;
+}
+
+/* STATUS */
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.producao { background: orange; }
+.finalizado { background: green; }
+.atrasado { background: red; }
+
+/* PROGRESSO */
+.barra {
+  width: 100%;
+  background: #eee;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.progresso {
+  height: 10px;
+  background: #C1121F;
+  border-radius: 5px;
+}
+
+/* LINKS */
+a {
+  color: #C1121F;
+  text-decoration: none;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h2>Área do Cliente</h2>
+  <button class="logout" onclick="logout()">Sair</button>
+</div>
+
+<div class="container">
+
+  <h3>Seus Projetos</h3>
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <h4>Cozinha Planejada</h4>
+    
+    <span class="status producao">Em produção</span>
+
+    <p>Prazo: 30/04/2026</p>
+    <p>Valor: R$ 12.000</p>
+
+    <div class="barra">
+      <div class="progresso" style="width: 60%;"></div>
+    </div>
+
+    <br>
+
+    <a href="#">📄 Baixar orçamento</a><br>
+    <a href="#">📑 Baixar contrato</a>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <h4>Guarda-roupa</h4>
+    
+    <span class="status finalizado">Finalizado</span>
+
+    <p>Prazo: Entregue</p>
+    <p>Valor: R$ 8.500</p>
+
+    <div class="barra">
+      <div class="progresso" style="width: 100%;"></div>
+    </div>
+
+    <br>
+
+    <a href="#">📄 Baixar orçamento</a><br>
+    <a href="#">📑 Baixar contrato</a>
+  </div>
+
+</div>
+
+<script>
+function logout(){
+  window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
